@@ -1,0 +1,11 @@
+/* Bounce In */
+.hvr-bounce-in {
+	transition-duration: var(--hvr-slow-duration);
+
+	&:hover,
+	&:focus,
+	&:active {
+		transform: scale(1.2);
+		transition-timing-function: cubic-bezier(.47,2.02,.31,-0.36);
+	}
+}

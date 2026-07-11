@@ -1,0 +1,11 @@
+/* Push */
+.hvr-push {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-push;
+		animation-duration: .3s;
+		animation-timing-function: linear;
+		animation-iteration-count: 1;
+	}
+}

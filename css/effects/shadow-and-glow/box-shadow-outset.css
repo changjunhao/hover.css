@@ -1,0 +1,11 @@
+/* Box Shadow Outset */
+.hvr-box-shadow-outset {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: box-shadow;
+
+	&:hover,
+	&:focus,
+	&:active {
+		box-shadow: 2px 2px 2px var(--hvr-shadow-color);
+	}
+}

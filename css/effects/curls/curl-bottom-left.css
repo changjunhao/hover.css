@@ -1,0 +1,31 @@
+/* Curl Bottom Left */
+.hvr-curl-bottom-left {
+	position: relative;
+
+	&::before {
+		pointer-events: none;
+		position: absolute;
+		content: '';
+		height: 0;
+		width: 0;
+		bottom: 0;
+		left: 0;
+		background: linear-gradient(
+			45deg,
+			var(--hvr-reveal-area-color) 45%,
+			var(--hvr-curl-line-color) 50%,
+			var(--hvr-curl-transition-color) 56%,
+			var(--hvr-curl-last-color) 80%
+		);
+		box-shadow: 1px -1px 1px rgba(0, 0, 0, .4);
+		transition-duration: var(--hvr-medium-duration);
+		transition-property: width, height;
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		width: var(--hvr-curl-width);
+		height: var(--hvr-curl-height);
+	}
+}

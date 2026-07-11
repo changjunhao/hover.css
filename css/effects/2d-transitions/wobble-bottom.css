@@ -1,0 +1,13 @@
+/* Wobble Bottom */
+.hvr-wobble-bottom {
+	transform-origin: 100% 0;
+
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-wobble-bottom;
+		animation-duration: 1s;
+		animation-timing-function: ease-in-out;
+		animation-iteration-count: 1;
+	}
+}

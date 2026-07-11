@@ -1,0 +1,22 @@
+/* Icon Drop */
+.hvr-icon-drop {
+
+	& .hvr-icon {
+		transform: translateZ(0);
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			opacity: 0;
+			transition-duration: var(--hvr-medium-duration);
+			animation-name: hvr-icon-drop;
+			animation-duration: var(--hvr-slow-duration);
+			animation-delay: var(--hvr-medium-duration);
+			animation-fill-mode: forwards;
+			animation-timing-function: cubic-bezier(.52,1.64,.37,.66);
+		}
+	}
+}

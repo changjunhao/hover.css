@@ -1,0 +1,12 @@
+/* Skew Forward */
+.hvr-skew-forward {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: transform;
+	transform-origin: 0 100%;
+
+	&:hover,
+	&:focus,
+	&:active {
+		transform: skew(-10deg);
+	}
+}

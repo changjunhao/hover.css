@@ -1,0 +1,20 @@
+/* Icon Pulse */
+.hvr-icon-pulse {
+
+	& .hvr-icon {
+		transform: translateZ(0);
+		transition-timing-function: ease-out;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			animation-name: hvr-icon-pulse;
+			animation-duration: 1s;
+			animation-timing-function: linear;
+			animation-iteration-count: infinite;
+		}
+	}
+}

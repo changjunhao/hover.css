@@ -1,0 +1,31 @@
+/* Ripple Out */
+@keyframes hvr-ripple-out {
+	100% {
+		top: -12px;
+		right: -12px;
+		bottom: -12px;
+		left: -12px;
+		opacity: 0;
+	}
+}
+
+.hvr-ripple-out {
+	position: relative;
+
+	&::before {
+		content: '';
+		position: absolute;
+		border: var(--hvr-primary-color) solid 6px;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		animation-duration: 1s;
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		animation-name: hvr-ripple-out;
+	}
+}

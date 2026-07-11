@@ -1,0 +1,11 @@
+/* Glow */
+.hvr-glow {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: box-shadow;
+
+	&:hover,
+	&:focus,
+	&:active {
+		box-shadow: 0 0 8px var(--hvr-shadow-color);
+	}
+}

@@ -1,0 +1,28 @@
+/* Underline Reveal */
+.hvr-underline-reveal {
+	position: relative;
+	overflow: hidden;
+
+	&::before {
+		content: "";
+		position: absolute;
+		z-index: -1;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: var(--hvr-active-color);
+		height: 4px;
+		transform: translateY(4px);
+		transition-property: transform;
+		transition-duration: var(--hvr-medium-duration);
+		transition-timing-function: ease-out;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		&::before {
+			transform: translateY(0);
+		}
+	}
+}

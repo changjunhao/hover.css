@@ -1,0 +1,11 @@
+/* Pulse */
+.hvr-pulse {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-pulse;
+		animation-duration: 1s;
+		animation-timing-function: linear;
+		animation-iteration-count: infinite;
+	}
+}

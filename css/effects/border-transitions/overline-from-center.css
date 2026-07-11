@@ -1,0 +1,28 @@
+/* Overline From Center */
+.hvr-overline-from-center {
+	position: relative;
+	overflow: hidden;
+
+	&::before {
+		content: "";
+		position: absolute;
+		z-index: -1;
+		left: 51%;
+		right: 51%;
+		top: 0;
+		background: var(--hvr-active-color);
+		height: 4px;
+		transition-property: left, right;
+		transition-duration: var(--hvr-medium-duration);
+		transition-timing-function: ease-out;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		&::before {
+			left: 0;
+			right: 0;
+		}
+	}
+}

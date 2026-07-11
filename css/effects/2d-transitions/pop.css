@@ -1,0 +1,11 @@
+/* Pop */
+.hvr-pop {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-pop;
+		animation-duration: var(--hvr-medium-duration);
+		animation-timing-function: linear;
+		animation-iteration-count: 1;
+	}
+}

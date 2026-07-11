@@ -1,0 +1,24 @@
+/* Bubble Right */
+.hvr-bubble-right {
+	position: relative;
+
+	&::before {
+		pointer-events: none;
+		position: absolute;
+		z-index: -1;
+		content: '';
+		border-style: solid;
+		transition-duration: var(--hvr-medium-duration);
+		transition-property: transform;
+		top: calc(50% - var(--hvr-tip-height));
+		right: 0;
+		border-width: var(--hvr-tip-height) 0 var(--hvr-tip-height) var(--hvr-tip-width);
+		border-color: transparent transparent transparent var(--hvr-tip-color);
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		transform: translateX(var(--hvr-tip-width));
+	}
+}

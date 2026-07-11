@@ -1,0 +1,18 @@
+/* Icon Down */
+.hvr-icon-down {
+
+	& .hvr-icon {
+		transform: translateZ(0);
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			animation-name: hvr-icon-down;
+			animation-duration: .75s;
+			animation-timing-function: ease-out;
+		}
+	}
+}

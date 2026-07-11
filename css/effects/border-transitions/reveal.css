@@ -1,0 +1,30 @@
+/* Reveal */
+.hvr-reveal {
+	position: relative;
+	overflow: hidden;
+
+	&::before {
+		content: "";
+		position: absolute;
+		z-index: -1;
+		left: 0;
+		right: 0;
+		top: 0;
+		bottom: 0;
+		border-color: var(--hvr-active-color);
+		border-style: solid;
+		border-width: 0;
+		transition-property: border-width;
+		transition-duration: var(--hvr-fast-duration);
+		transition-timing-function: ease-out;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		&::before {
+			transform: translateY(0);
+			border-width: 4px;
+		}
+	}
+}

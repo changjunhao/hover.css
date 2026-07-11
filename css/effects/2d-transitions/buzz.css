@@ -1,0 +1,11 @@
+/* Buzz */
+.hvr-buzz {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-buzz;
+		animation-duration: .15s;
+		animation-timing-function: linear;
+		animation-iteration-count: infinite;
+	}
+}

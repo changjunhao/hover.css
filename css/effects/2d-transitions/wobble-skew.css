@@ -1,0 +1,11 @@
+/* Wobble Skew */
+.hvr-wobble-skew {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-wobble-skew;
+		animation-duration: 1s;
+		animation-timing-function: ease-in-out;
+		animation-iteration-count: 1;
+	}
+}

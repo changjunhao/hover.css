@@ -1,0 +1,36 @@
+{
+  "name": "@theogony/hover.css",
+  "version": "1.0.0",
+  "description": "A collection of modern CSS powered hover effects using Custom Properties, native nesting, and @layer",
+  "main": "css/hover.css",
+  "style": "css/hover.css",
+  "files": [
+    "css/",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "lightningcss --bundle --minify css/hover.css -o css/hover.min.css",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "css",
+    "hover",
+    "effects",
+    "animations"
+  ],
+  "author": "Hover.css Contributors",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/changjunhao/hover.css"
+  },
+  "homepage": "https://github.com/changjunhao/hover.css#readme",
+  "bugs": {
+    "url": "https://github.com/changjunhao/hover.css/issues"
+  },
+  "devDependencies": {
+    "lightningcss-cli": "^1.32.0"
+  }
+}

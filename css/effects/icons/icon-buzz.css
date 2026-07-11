@@ -1,0 +1,20 @@
+/* Icon Buzz */
+.hvr-icon-buzz {
+	transition-duration: var(--hvr-medium-duration);
+
+	& .hvr-icon {
+		transform: translateZ(0);
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			animation-name: hvr-icon-buzz;
+			animation-duration: .15s;
+			animation-timing-function: linear;
+			animation-iteration-count: infinite;
+		}
+	}
+}

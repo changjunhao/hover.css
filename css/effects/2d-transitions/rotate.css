@@ -1,0 +1,11 @@
+/* Rotate */
+.hvr-rotate {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: transform;
+
+	&:hover,
+	&:focus,
+	&:active {
+		transform: rotate(4deg);
+	}
+}

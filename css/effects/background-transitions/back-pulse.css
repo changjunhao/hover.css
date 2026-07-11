@@ -1,0 +1,25 @@
+/* Back Pulse */
+@keyframes hvr-back-pulse {
+	50% {
+		background-color: rgba(32, 152, 209, .75);
+	}
+}
+
+.hvr-back-pulse {
+	overflow: hidden;
+	transition-duration: var(--hvr-slow-duration);
+	transition-property: color, background-color;
+
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-back-pulse;
+		animation-duration: 1s;
+		animation-delay: var(--hvr-slow-duration);
+		animation-timing-function: linear;
+		animation-iteration-count: infinite;
+		background-color: var(--hvr-active-color);
+		background-color: rgba(32, 152, 209, 1);
+		color: white;
+	}
+}

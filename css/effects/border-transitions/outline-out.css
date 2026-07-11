@@ -1,0 +1,25 @@
+/* Outline Out */
+.hvr-outline-out {
+	position: relative;
+
+	&::before {
+		content: '';
+		position: absolute;
+		border: var(--hvr-primary-color) solid 4px;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		transition-duration: .3s;
+		transition-property: top, right, bottom, left;
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		top: -8px;
+		right: -8px;
+		bottom: -8px;
+		left: -8px;
+	}
+}

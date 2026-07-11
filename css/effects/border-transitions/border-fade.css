@@ -1,0 +1,16 @@
+/* Border Fade */
+.hvr-border-fade {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: box-shadow;
+	box-shadow:
+			inset 0 0 0 4px var(--hvr-primary-color),
+			0 0 1px rgba(0, 0, 0, 0); /* Hack to improve aliasing on mobile/tablet devices */
+
+	&:hover,
+	&:focus,
+	&:active {
+		box-shadow:
+			inset 0 0 0 4px var(--hvr-active-color),
+			0 0 1px rgba(0, 0, 0, 0); /* Hack to improve aliasing on mobile/tablet devices */
+	}
+}

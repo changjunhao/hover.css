@@ -1,0 +1,23 @@
+/* Trim */
+.hvr-trim {
+	position: relative;
+
+	&::before {
+		content: '';
+		position: absolute;
+		border: white solid 4px;
+		top: 4px;
+		left: 4px;
+		right: 4px;
+		bottom: 4px;
+		opacity: 0;
+		transition-duration: var(--hvr-medium-duration);
+		transition-property: opacity;
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		opacity: 1;
+	}
+}

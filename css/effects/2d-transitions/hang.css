@@ -1,0 +1,14 @@
+/* Hang */
+.hvr-hang {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-hang-sink, hvr-hang;
+		animation-duration: .3s, 1.5s;
+		animation-delay: 0s, .3s;
+		animation-timing-function: ease-out, ease-in-out;
+		animation-iteration-count: 1, infinite;
+		animation-fill-mode: forwards;
+		animation-direction: normal, alternate;
+	}
+}

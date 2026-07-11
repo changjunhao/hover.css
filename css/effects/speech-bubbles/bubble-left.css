@@ -1,0 +1,24 @@
+/* Bubble Left */
+.hvr-bubble-left {
+	position: relative;
+
+	&::before {
+		pointer-events: none;
+		position: absolute;
+		z-index: -1;
+		content: '';
+		border-style: solid;
+		transition-duration: var(--hvr-medium-duration);
+		transition-property: transform;
+		top: calc(50% - var(--hvr-tip-height));
+		left: 0;
+		border-width: var(--hvr-tip-height) var(--hvr-tip-width) var(--hvr-tip-height) 0;
+		border-color: transparent var(--hvr-tip-color) transparent transparent;
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		transform: translateX(calc(var(--hvr-tip-width) * -1));
+	}
+}

@@ -1,0 +1,11 @@
+/* Forward */
+.hvr-forward {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: transform;
+
+	&:hover,
+	&:focus,
+	&:active {
+		transform: translateX(8px);
+	}
+}

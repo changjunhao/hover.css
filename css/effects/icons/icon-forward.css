@@ -1,0 +1,20 @@
+/* Icon Forward */
+.hvr-icon-forward {
+	transition-duration: var(--hvr-fast-duration);
+
+	& .hvr-icon {
+		transform: translateZ(0);
+		transition-duration: var(--hvr-fast-duration);
+		transition-property: transform;
+		transition-timing-function: ease-out;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			transform: translateX(4px);
+		}
+	}
+}

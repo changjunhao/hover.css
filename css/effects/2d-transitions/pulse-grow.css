@@ -1,0 +1,12 @@
+/* Pulse Grow */
+.hvr-pulse-grow {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-pulse-grow;
+		animation-duration: var(--hvr-medium-duration);
+		animation-timing-function: linear;
+		animation-iteration-count: infinite;
+		animation-direction: alternate;
+	}
+}

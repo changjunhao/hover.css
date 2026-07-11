@@ -1,0 +1,13 @@
+/* Fade */
+.hvr-fade {
+	overflow: hidden;
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: color, background-color;
+
+	&:hover,
+	&:focus,
+	&:active {
+		background-color: var(--hvr-active-color);
+		color: white;
+	}
+}

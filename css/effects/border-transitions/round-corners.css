@@ -1,0 +1,11 @@
+/* Round Corners */
+.hvr-round-corners {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: border-radius;
+
+	&:hover,
+	&:focus,
+	&:active {
+		border-radius: 1em;
+	}
+}

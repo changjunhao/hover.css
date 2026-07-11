@@ -1,0 +1,279 @@
+/*
+ * @theogony/hover.css — Demo Page Styles
+ *
+ * These are demo page styles only. You don't need to include
+ * this file on your own site — only hover.css is required.
+ */
+
+body {
+  margin: 0;
+  padding: 40px 0 0 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #333;
+  line-height: 140%;
+}
+
+hr {
+  margin-top: 2em;
+  background-color: #ddd;
+  border: none;
+  height: 1px;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-size: .875em;
+  font-weight: 700;
+}
+
+nav li {
+  list-style: none;
+  display: block;
+  margin-left: 1em;
+  margin-right: 1em;
+}
+
+@media only screen and (min-width: 768px) {
+  nav li {
+    display: inline-block;
+  }
+}
+
+.sep {
+  color: #ddd;
+  margin: 0 4px;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.browsehappy {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 1em;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+img {
+  border: none;
+}
+
+small {
+  display: block;
+}
+
+p,
+[class^="hvr-"]:not(.hvr-icon) {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+[class^="hvr-"]:not(.hvr-icon) {
+  margin: .4em;
+  padding: 1em;
+  cursor: pointer;
+  background: #e1e1e1;
+  text-decoration: none;
+  color: #666;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.aligncenter {
+  text-align: center;
+}
+
+.sup {
+  vertical-align: super;
+  margin-left: -1em;
+  padding: .21875em;
+  line-height: 100%;
+  font-size: .21875em;
+  border: #eee solid 1px;
+  border-radius: 4px;
+  color: inherit;
+}
+
+.sup:hover {
+  background: #eee;
+}
+
+a {
+  color: #2098D1;
+  text-decoration: none;
+}
+
+.footer a:hover,
+.nav:hover {
+  color: #207AD1;
+}
+
+.nav {
+  display: inline-block;
+  font-size: .8em;
+}
+
+.nav.hvr-icon-down,
+.nav.hvr-icon-forward {
+  padding-right: 1.2em;
+}
+
+.nav:hover,
+.nav:focus,
+.nav:active {
+  text-decoration: none;
+}
+
+.intro {
+  max-width: 680px;
+  margin: 20px auto 0 auto;
+}
+
+.button.cta {
+  display: inline-block;
+  position: relative;
+  margin: 1.2em 0 1em 0;
+  padding: 1em;
+  background: #2098D1;
+  border: none;
+  text-decoration: none;
+  font-weight: 700;
+  color: white;
+}
+
+.effects {
+  margin-top: 6em;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3em;
+}
+
+h2 {
+  margin-top: 2em;
+}
+
+h3 {
+  margin: 0;
+}
+
+.about {
+  border-top: #333 solid 2px;
+  border-bottom: #333 solid 2px;
+}
+
+.footer {
+  overflow: hidden;
+  width: auto;
+  margin-top: 6em;
+  font-size: .9em;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.credit {
+  font-size: .8em;
+  font-weight: normal;
+}
+
+.download {
+  margin-top: 2.6em;
+}
+
+/* Reduced motion notice */
+.reduced-motion-notice {
+  display: none;
+  padding: 1em;
+  margin: 1em 0;
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  text-align: center;
+  color: #856404;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reduced-motion-notice {
+    display: block;
+  }
+}
+
+/* Icon SVG styling */
+.hvr-icon {
+  display: inline-block;
+  vertical-align: middle;
+  width: 1em;
+  height: 1em;
+}
+
+/* Footer / made-by section */
+.made-by {
+  display: block;
+  margin-top: 3em;
+  padding-top: 3em;
+  padding-bottom: 1em;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.125em;
+  text-align: center;
+  line-height: 1.6;
+  background: #181818;
+  color: #777;
+}
+
+.made-by ul,
+.made-by p {
+  margin: 0;
+  padding: 0;
+}
+
+.made-by ul {
+  margin-bottom: .25em;
+}
+
+.made-by li {
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.made-by p {
+  margin-top: .4em;
+  font-size: .875em;
+}
+
+.made-by a {
+  display: inline-block;
+  padding: 0 .125em;
+  color: #B1B1B1;
+  transition-duration: .2s;
+  transition-property: color;
+}
+
+.made-by a:focus,
+.made-by a:hover {
+  color: white;
+}
+
+.made-by small {
+  display: block;
+  margin-top: 3em;
+  font-size: .625em;
+}
+
+@media only screen and (min-width: 360px) {
+  h1 {
+    font-size: 4em;
+  }
+}

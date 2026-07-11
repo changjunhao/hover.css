@@ -1,0 +1,11 @@
+/* Wobble Horizontal */
+.hvr-wobble-horizontal {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-wobble-horizontal;
+		animation-duration: 1s;
+		animation-timing-function: ease-in-out;
+		animation-iteration-count: 1;
+	}
+}

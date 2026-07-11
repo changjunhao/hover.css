@@ -1,0 +1,32 @@
+/* Hover.css Design Tokens */
+:root {
+  /* Durations */
+  --hvr-fast-duration: 0.1s;
+  --hvr-medium-duration: 0.3s;
+  --hvr-slow-duration: 0.5s;
+
+  /* Colors */
+  --hvr-primary-color: #e1e1e1;
+  --hvr-secondary-color: #666;
+  --hvr-highlight-color: #ccc;
+  --hvr-active-color: #2098D1;
+  --hvr-shadow-color: rgba(0, 0, 0, 0.6);
+
+  /* Speech bubble tips */
+  --hvr-tip-width: 10px;
+  --hvr-tip-height: 10px;
+  --hvr-tip-color: var(--hvr-primary-color);
+
+  /* Space between text and arrows */
+  --hvr-space-between-text-and-arrows: 2.2em;
+
+  /* Curl dimensions */
+  --hvr-curl-width: 25px;
+  --hvr-curl-height: 25px;
+
+  /* Curl colors */
+  --hvr-reveal-area-color: white;
+  --hvr-curl-line-color: #aaa;
+  --hvr-curl-transition-color: #ccc;
+  --hvr-curl-last-color: white;
+}

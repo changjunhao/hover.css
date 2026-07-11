@@ -1,0 +1,12 @@
+/* Grow Shadow */
+.hvr-grow-shadow {
+	transition-duration: var(--hvr-medium-duration);
+	transition-property: box-shadow, transform;
+
+	&:hover,
+	&:focus,
+	&:active {
+		box-shadow: 0 10px 10px -10px rgba(0, 0, 0, 0.5);
+		transform: scale(1.1);
+	}
+}

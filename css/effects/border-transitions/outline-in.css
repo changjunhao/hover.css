@@ -1,0 +1,28 @@
+/* Outline In */
+.hvr-outline-in {
+	position: relative;
+
+	&::before {
+		pointer-events: none;
+		content: '';
+		position: absolute;
+		border: var(--hvr-primary-color) solid 4px;
+		top: -16px;
+		right: -16px;
+		bottom: -16px;
+		left: -16px;
+		opacity: 0;
+		transition-duration: .3s;
+		transition-property: top, right, bottom, left;
+	}
+
+	&:hover::before,
+	&:focus::before,
+	&:active::before {
+		top: -8px;
+		right: -8px;
+		bottom: -8px;
+		left: -8px;
+		opacity: 1;
+	}
+}

@@ -1,0 +1,19 @@
+/* Icon Float Away */
+.hvr-icon-float-away {
+
+	& .hvr-icon {
+		transform: translateZ(0);
+		animation-duration: var(--hvr-slow-duration);
+		animation-fill-mode: forwards;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			animation-name: hvr-icon-float-away;
+			animation-timing-function: ease-out;
+		}
+	}
+}

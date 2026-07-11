@@ -1,0 +1,27 @@
+/* Overline From Left */
+.hvr-overline-from-left {
+	position: relative;
+	overflow: hidden;
+
+	&::before {
+		content: "";
+		position: absolute;
+		z-index: -1;
+		left: 0;
+		right: 100%;
+		top: 0;
+		background: var(--hvr-active-color);
+		height: 4px;
+		transition-property: right;
+		transition-duration: var(--hvr-medium-duration);
+		transition-timing-function: ease-out;
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+		&::before {
+			right: 0;
+		}
+	}
+}

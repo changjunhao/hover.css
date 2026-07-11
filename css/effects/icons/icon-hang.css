@@ -1,0 +1,23 @@
+/* Icon Hang */
+.hvr-icon-hang {
+	transition-duration: var(--hvr-medium-duration);
+
+	& .hvr-icon {
+		transform: translateZ(0);
+	}
+
+	&:hover,
+	&:focus,
+	&:active {
+
+		& .hvr-icon {
+			animation-name: hvr-icon-hang-sink, hvr-icon-hang;
+			animation-duration: .3s, 1.5s;
+			animation-delay: 0s, .3s;
+			animation-timing-function: ease-out, ease-in-out;
+			animation-iteration-count: 1, infinite;
+			animation-fill-mode: forwards;
+			animation-direction: normal, alternate;
+		}
+	}
+}

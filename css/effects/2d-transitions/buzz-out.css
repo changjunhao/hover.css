@@ -1,0 +1,11 @@
+/* Buzz Out */
+.hvr-buzz-out {
+	&:hover,
+	&:focus,
+	&:active {
+		animation-name: hvr-buzz-out;
+		animation-duration: .75s;
+		animation-timing-function: linear;
+		animation-iteration-count: 1;
+	}
+}
