@@ -24,11 +24,14 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/changjunhao/hover.css"
+    "url": "git+https://github.com/changjunhao/hover.css.git"
   },
   "homepage": "https://github.com/changjunhao/hover.css#readme",
   "bugs": {
     "url": "https://github.com/changjunhao/hover.css/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "devDependencies": {
     "lightningcss-cli": "^1.32.0"
